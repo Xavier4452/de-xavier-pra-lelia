@@ -175,7 +175,7 @@ button:hover {
 
 <div class="container">
 
-    <div class="coracao">❤️❣️</div>
+    <div class="coracao">❤️</div>
 
     <h1>De. Xavier Pra. Leila</h1>
 
@@ -188,7 +188,7 @@ button:hover {
         <strong>01 de Janeiro de 2026</strong>
     </p>
 
-    <h2>❤️ O nosso tempo juntos♥️</h2>
+    <h2>❤️ O nosso tempo juntos</h2>
 
     <div class="contador">
         <div class="tempo">
@@ -352,15 +352,7 @@ atualizarContagem();
 setInterval(atualizarContagem, 1000);
 </script>
 
-    function abrirCarta() {
-    const carta = document.getElementById("carta");
-    carta.style.display = "block";
-  
-    carta.scrollIntoView({
-        behavior: "smooth",
-        block: "center"
-    });
-}
+    <button onclick="abrirCarta()">
         Ler uma mensagem especial 💌
     </button>
 
@@ -381,9 +373,10 @@ setInterval(atualizarContagem, 1000);
 
         <p class="assinatura">
             Com amor,<br>
-            Xavier ❤️♥️
+            Xavier ❤️
         </p>
-    
+
+        <button onclick="abrirSurpresa()">
             Tenho outra surpresa... 🎁
         </button>
     </div>
