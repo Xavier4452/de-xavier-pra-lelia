@@ -4,6 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#570025">
+<meta name="description" content="Uma história de amor escrita por Xavier para Leila.">
 <title>De Xavier Pra Leila ❤️</title>
 
 <style>
@@ -25,7 +27,7 @@ body {
 .container {
     max-width: 700px;
     width: 92%;
-    margin: 55px auto;
+    margin: 45px auto;
     padding: 35px 25px;
     background: rgba(255,255,255,0.09);
     border: 1px solid rgba(255,255,255,0.2);
@@ -42,18 +44,6 @@ h1 {
     margin-bottom: 12px;
 }
 
-.subtitulo {
-    font-size: 17px;
-    color: #ffe0eb;
-    margin-bottom: 25px;
-}
-
-.coracao {
-    font-size: 75px;
-    animation: pulsar 1.5s infinite;
-    margin: 20px;
-}
-
 h2 {
     color: #ffb4ce;
     margin: 25px 0 15px;
@@ -65,9 +55,21 @@ p {
     margin-bottom: 18px;
 }
 
+.subtitulo {
+    font-size: 17px;
+    color: #ffe0eb;
+    margin-bottom: 25px;
+}
+
 .data {
     color: #ffd1df;
     font-size: 16px;
+}
+
+.coracao {
+    font-size: 75px;
+    animation: pulsar 1.5s infinite;
+    margin: 20px;
 }
 
 .contador {
@@ -105,19 +107,29 @@ button {
     cursor: pointer;
     margin: 12px;
     transition: 0.3s;
+    font-family: Georgia, serif;
 }
 
 button:hover {
-    transform: scale(1.07);
+    transform: scale(1.05);
     box-shadow: 0 5px 20px #ff4d8177;
 }
 
-#carta, #surpresa {
+button:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+
+.conteudo-escondido {
     display: none;
     margin-top: 30px;
     padding: 22px;
     background: rgba(255,255,255,0.08);
     border-radius: 18px;
+}
+
+.conteudo-escondido.aberto {
+    display: block;
     animation: aparecer 1s ease;
 }
 
@@ -126,6 +138,55 @@ button:hover {
     font-size: 25px;
     font-style: italic;
     margin-top: 25px;
+}
+
+.primeiro-ano {
+    padding: 20px;
+    margin: 25px 0;
+    background: rgba(255,255,255,0.06);
+    border-radius: 18px;
+}
+
+.contagem-aniversario {
+    padding: 25px 15px;
+    margin: 25px 0;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #250008, #111);
+    border: 1px solid #a00030;
+}
+
+.relogio {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.relogio div {
+    background: #3a0010;
+    border: 1px solid #ff1744;
+    border-radius: 12px;
+    padding: 15px 10px;
+    min-width: 65px;
+}
+
+.relogio span {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff416c;
+}
+
+.relogio small {
+    font-size: 12px;
+}
+
+.player-musica {
+    margin: 30px 0;
+    padding: 20px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 18px;
 }
 
 .rodape {
@@ -159,25 +220,45 @@ button:hover {
 }
 
 @keyframes aparecer {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @media(max-width: 480px) {
     h1 { font-size: 31px; }
-    .container { margin: 25px auto; padding: 25px 17px; }
+    .container {
+        margin: 25px auto;
+        padding: 25px 17px;
+    }
     p { font-size: 16px; }
+    button {
+        max-width: 100%;
+        font-size: 15px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<main class="container">
 
     <div class="coracao">❤️</div>
 
-    <h1>De. Xavier Pra. Leila</h1>
+    <h1>De Xavier Pra Leila</h1>
 
     <div class="subtitulo">
         Uma história de amor que continua a ser escrita...
@@ -247,116 +328,66 @@ button:hover {
         lutar pela nossa felicidade.
     </p>
 
-<div class="primeiro-ano">
-    <h2>365 dias de nós dois? ❤️</h2>
+    <section class="primeiro-ano">
+        <h2>365 dias de nós dois? ❤️</h2>
 
-    <p>
-        No dia 01 de janeiro de 2027,
-        celebraremos o nosso primeiro ano juntos.
-    </p>
+        <p>
+            No dia 01 de janeiro de 2027,
+            celebraremos o nosso primeiro ano juntos.
+        </p>
 
-    <p>
-        Um ano desde que começámos a escrever
-        esta história tão especial.
-    </p>
+        <p>
+            Um ano desde que começámos a escrever
+            esta história tão especial.
+        </p>
 
-    <p>
-        E o meu maior desejo é que este seja
-        apenas o primeiro de muitos anos
-        ao teu lado, Leila.
-    </p>
+        <p>
+            E o meu maior desejo é que este seja
+            apenas o primeiro de muitos anos
+            ao teu lado, Leila.
+        </p>
 
-    <h2>01.01.2027 💍</h2>
-    <p>O nosso primeiro aniversário de namoro!</p>
-</div>
+        <h2>01.01.2027 💍</h2>
+        <p>O nosso primeiro aniversário de namoro!</p>
+    </section>
 
+    <section class="contagem-aniversario">
+        <h2>O nosso primeiro ano ❤️</h2>
 
-<div class="contagem-aniversario">
-    <h2>O nosso primeiro ano ❤️</h2>
-    <p>Falta pouco para celebrarmos o nosso primeiro aniversário!</p>
+        <p id="mensagemAniversario">
+            Falta pouco para celebrarmos o nosso primeiro aniversário!
+        </p>
 
-    <div class="relogio">
-    <div><span id="diasRestantes">0</span><small>Dias</small></div>
-    <div><span id="horas">00</span><small>Horas</small></div>
-    <div><span id="minutos">00</span><small>Minutos</small></div>
-    <div><span id="segundos">00</span><small>Segundos</small></div>
-</div>
+        <div class="relogio" id="relogio">
+            <div>
+                <span id="diasRestantes">0</span>
+                <small>Dias</small>
+            </div>
 
-    <p>01 de Janeiro de 2027 💍</p>
-</div>
+            <div>
+                <span id="horas">00</span>
+                <small>Horas</small>
+            </div>
 
-<style>
-.contagem-aniversario {
-    text-align: center;
-    padding: 25px 15px;
-    margin: 25px 0;
-    border-radius: 20px;
-    background: linear-gradient(135deg, #250008, #111);
-    color: white;
-    border: 1px solid #a00030;
-}
+            <div>
+                <span id="minutos">00</span>
+                <small>Minutos</small>
+            </div>
 
-.relogio {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin: 25px 0;
-}
+            <div>
+                <span id="segundos">00</span>
+                <small>Segundos</small>
+            </div>
+        </div>
 
-.relogio div {
-    background: #3a0010;
-    border: 1px solid #ff1744;
-    border-radius: 12px;
-    padding: 15px 10px;
-    min-width: 65px;
-}
+        <p>01 de Janeiro de 2027 💍</p>
+    </section>
 
-.relogio span {
-    display: block;
-    font-size: 28px;
-    font-weight: bold;
-    color: #ff416c;
-}
-
-.relogio small {
-    font-size: 12px;
-}
-</style>
-
-<script>
-function atualizarContagem() {
-    const destino = new Date(2027, 0, 1, 0, 0, 0).getTime();
-    const agora = Date.now();
-    const diferenca = destino - agora;
-
-    if (diferenca <= 0) {
-        document.querySelector(".contagem-aniversario").innerHTML =
-            "<h2>Chegou o nosso dia, Leila! ❤️</h2>" +
-            "<p>Feliz primeiro aniversário! 💍</p>";
-        return;
-    }
-
-    const dias = Math.floor(diferenca / 86400000);
-    const horas = Math.floor((diferenca % 86400000) / 3600000);
-    const minutos = Math.floor((diferenca % 3600000) / 60000);
-    const segundos = Math.floor((diferenca % 60000) / 1000);
-
-    document.getElementById("diasRestantes").textContent = dias;
-    document.getElementById("horas").textContent = String(horas).padStart(2, "0");
-    document.getElementById("minutos").textContent = String(minutos).padStart(2, "0");
-    document.getElementById("segundos").textContent = String(segundos).padStart(2, "0");
-}
-
-atualizarContagem();
-setInterval(atualizarContagem, 1000);
-</script>
-
-    <button onclick="abrirCarta()">
+    <button type="button" id="botaoCarta" onclick="abrirCarta()">
         Ler uma mensagem especial 💌
     </button>
 
-    <div id="carta">
+    <section id="carta" class="conteudo-escondido" hidden>
         <h2>Leila, tu és especial! ❤️</h2>
 
         <p>
@@ -376,13 +407,14 @@ setInterval(atualizarContagem, 1000);
             Xavier ❤️
         </p>
 
-        <button onclick="abrirSurpresa()">
+        <button type="button" id="botaoSurpresa" onclick="abrirSurpresa()">
             Tenho outra surpresa... 🎁
         </button>
-    </div>
+    </section>
 
-    <div id="surpresa">
+    <section id="surpresa" class="conteudo-escondido" hidden>
         <div class="coracao">💖</div>
+
         <h2>Para sempre nós dois?</h2>
 
         <p>
@@ -396,20 +428,42 @@ setInterval(atualizarContagem, 1000);
         </p>
 
         <h2>EU AMO-TE! ❤️</h2>
+
+        <p class="assinatura">
+            Hoje, amanhã e em todos os dias que virão.<br>
+            Xavier ❤️
+        </p>
+    </section>
+
+    <div class="player-musica">
+        <p>🎵 Uma música para nós dois</p>
+
+        <audio id="musica" loop preload="none">
+            <source src="amor-bateu-a-porta.mp3" type="audio/mpeg">
+        </audio>
+
+        <button type="button" onclick="tocarMusica()" id="botaoMusica">
+            ❤️ Tocar nossa música
+        </button>
     </div>
 
-    <div class="rodape">
+    <footer class="rodape">
         Feito com amor por Xavier.<br>
         01.01.2026 — Uma história em construção. ❤️
-    </div>
+    </footer>
 
-</div>
+</main>
 
 <script>
+"use strict";
 
 // DATA DE INÍCIO DO NAMORO
-const inicio = new Date(2026, 0, 1);
+const inicio = new Date(2026, 0, 1, 0, 0, 0);
 
+// DATA DO PRIMEIRO ANIVERSÁRIO
+const aniversario = new Date(2027, 0, 1, 0, 0, 0);
+
+// ATUALIZAR TEMPO DE NAMORO
 function atualizarContador() {
     const hoje = new Date();
 
@@ -417,21 +471,25 @@ function atualizarContador() {
         (hoje.getFullYear() - inicio.getFullYear()) * 12 +
         hoje.getMonth() - inicio.getMonth();
 
+    if (hoje.getDate() < inicio.getDate()) {
+        meses--;
+    }
+
+    meses = Math.max(0, meses);
+
     const dataMes = new Date(
         inicio.getFullYear(),
         inicio.getMonth() + meses,
-        1
+        inicio.getDate()
     );
 
-    const dias = Math.floor(
-        (hoje - dataMes) / 86400000
+    const dias = Math.max(
+        0,
+        Math.floor((hoje - dataMes) / 86400000)
     );
 
-    document.getElementById("meses").textContent =
-        Math.max(0, meses);
-
-    document.getElementById("dias").textContent =
-        Math.max(0, dias);
+    document.getElementById("meses").textContent = meses;
+    document.getElementById("dias").textContent = dias;
 
     let proximo = new Date(
         hoje.getFullYear(),
@@ -464,40 +522,141 @@ function atualizarContador() {
           " dias para o nosso próximo dia 01.";
 }
 
-atualizarContador();
-setInterval(criarCoracao, 700);
+// CONTAGEM PARA O ANIVERSÁRIO
+function atualizarContagem() {
+    const agora = Date.now();
+    const diferenca = aniversario.getTime() - agora;
 
-</script>
+    if (diferenca <= 0) {
+        document.getElementById("mensagemAniversario").textContent =
+            "Chegou o nosso grande dia, Leila! Feliz primeiro aniversário! ❤️";
 
-<!-- PLAYER DE MÚSICA -->
-<div class="player-musica">
-    <p>🎵 Uma música para nós dois</p>
+        document.getElementById("relogio").style.display = "none";
+        return;
+    }
 
-    <audio id="musica" loop>
-        <source src="amor-bateu-a-porta.mp3" type="audio/mpeg">
-    </audio>
+    const dias = Math.floor(diferenca / 86400000);
+    const horas = Math.floor((diferenca % 86400000) / 3600000);
+    const minutos = Math.floor((diferenca % 3600000) / 60000);
+    const segundos = Math.floor((diferenca % 60000) / 1000);
 
-    <button onclick="tocarMusica()" id="botaoMusica">
-        ❤️ Tocar nossa música
-    </button>
-</div>
+    document.getElementById("diasRestantes").textContent = dias;
+    document.getElementById("horas").textContent =
+        String(horas).padStart(2, "0");
 
-<script>
-function tocarMusica() {
+    document.getElementById("minutos").textContent =
+        String(minutos).padStart(2, "0");
+
+    document.getElementById("segundos").textContent =
+        String(segundos).padStart(2, "0");
+}
+
+// ABRIR E FECHAR CARTA
+function abrirCarta() {
+    const carta = document.getElementById("carta");
+    const botao = document.getElementById("botaoCarta");
+
+    const abrir = carta.hidden;
+
+    carta.hidden = !abrir;
+    carta.classList.toggle("aberto", abrir);
+
+    botao.textContent = abrir
+        ? "Fechar mensagem 💌"
+        : "Ler uma mensagem especial 💌";
+
+    if (abrir) {
+        setTimeout(() => {
+            carta.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }, 100);
+    }
+}
+
+// ABRIR E FECHAR SURPRESA
+function abrirSurpresa() {
+    const surpresa = document.getElementById("surpresa");
+    const botao = document.getElementById("botaoSurpresa");
+
+    const abrir = surpresa.hidden;
+
+    surpresa.hidden = !abrir;
+    surpresa.classList.toggle("aberto", abrir);
+
+    botao.textContent = abrir
+        ? "Fechar surpresa 🎁"
+        : "Tenho outra surpresa... 🎁";
+
+    if (abrir) {
+        criarExplosaoCoracoes();
+
+        setTimeout(() => {
+            surpresa.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }, 100);
+    }
+}
+
+// ANIMAÇÃO DE CORAÇÕES
+function criarCoracao() {
+    const coracao = document.createElement("div");
+
+    coracao.className = "heart";
+
+    const emojis = ["❤️", "💖", "💕", "💗"];
+
+    coracao.textContent =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+    coracao.style.left = Math.random() * 100 + "vw";
+    coracao.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    document.body.appendChild(coracao);
+
+    setTimeout(() => {
+        coracao.remove();
+    }, 8000);
+}
+
+// EXPLOSÃO DE CORAÇÕES AO ABRIR A SURPRESA
+function criarExplosaoCoracoes() {
+    for (let i = 0; i < 18; i++) {
+        setTimeout(criarCoracao, i * 100);
+    }
+}
+
+// REPRODUÇÃO DA MÚSICA
+async function tocarMusica() {
     const musica = document.getElementById("musica");
     const botao = document.getElementById("botaoMusica");
 
     if (musica.paused) {
-        musica.play();
-        botao.innerHTML = "⏸️ Pausar música";
+        try {
+            await musica.play();
+            botao.textContent = "⏸️ Pausar música";
+        } catch (erro) {
+            botao.textContent = "❤️ Tentar tocar novamente";
+            console.error("Erro ao reproduzir música:", erro);
+        }
     } else {
         musica.pause();
-        botao.innerHTML = "❤️ Tocar nossa música";
+        botao.textContent = "❤️ Tocar nossa música";
     }
 }
+
+// INICIALIZAÇÃO
+atualizarContador();
+atualizarContagem();
+
+setInterval(atualizarContador, 60000);
+setInterval(atualizarContagem, 1000);
+setInterval(criarCoracao, 700);
 </script>
 
 </body>
 </html>
-
-
